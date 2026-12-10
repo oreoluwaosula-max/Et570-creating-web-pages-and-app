@@ -1,0 +1,50 @@
+/* FIRST PAGE GRID */
+
+.grid-one {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 100px 200px 100px;
+    grid-template-areas:
+        "header header header"
+        "menu main right"
+        "menu footer footer";
+    gap: 10px;
+}
+
+/* SECOND PAGE GRID */
+
+.grid-two {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 100px 200px 100px;
+    grid-template-areas:
+        "top top top"
+        "left middle right"
+        "left bottom bottom";
+    gap: 10px;
+}
+
+/* GRID AREAS */
+
+.header { grid-area: header; background: lightblue; }
+.menu { grid-area: menu; background: lightpink; }
+.main { grid-area: main; background: lightyellow; }
+.right { grid-area: right; background: lightgreen; }
+.footer { grid-area: footer; background: lightgray; }
+
+.top { grid-area: top; background: lightblue; }
+.left { grid-area: left; background: lightpink; }
+.middle { grid-area: middle; background: lightyellow; }
+.bottom { grid-area: bottom; background: lightgray; }
+
+/* COMMON STYLING */
+
+.grid-one div,
+.grid-two div {
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+}

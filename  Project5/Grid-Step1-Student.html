@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Step 1 Student</title>
+
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: 100px 200px 100px;
+            grid-template-areas:
+                "header header header"
+                "menu main right"
+                "menu footer footer";
+            gap: 10px;
+        }
+
+        .header { grid-area: header; background: lightblue; }
+        .menu { grid-area: menu; background: lightpink; }
+        .main { grid-area: main; background: lightyellow; }
+        .right { grid-area: right; background: lightgreen; }
+        .footer { grid-area: footer; background: lightgray; }
+
+        .container div {
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My First CSS Grid</h1>
+
+    <div class="container">
+        <div class="header">Header</div>
+        <div class="menu">Menu</div>
+        <div class="main">Main</div>
+        <div class="right">Right</div>
+        <div class="footer">Footer</div>
+    </div>
+
+    <p>
+        <a href="Grid-Step2-Student.html">Please look at my other page</a>
+    </p>
+
+</body>
+</html>
