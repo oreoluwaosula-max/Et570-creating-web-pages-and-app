@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Ore-Oluwa Osula">
+  <title>Project #7 | Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="BuildCalculatorStudent.js" defer></script>
+</head>
+<body>
+  <main class="calculator">
+    <p class="eyebrow">Calculator</p>
+    <h1>Project #7</h1>
+    <p class="student">Created by <strong>Ore-Oluwa Osula</strong></p>
+
+    <form id="calculatorForm" novalidate>
+      <div class="fields">
+        <div>
+          <label for="firstNumber">Enter your 1st number</label>
+          <input type="number" id="firstNumber" step="any" inputmode="decimal" placeholder="e.g. 12">
+        </div>
+        <div>
+          <label for="secondNumber">Enter your 2nd number</label>
+          <input type="number" id="secondNumber" step="any" inputmode="decimal" placeholder="e.g. 4">
+        </div>
+      </div>
+
+      <p class="section-label">Choose an operation</p>
+      <div class="buttons">
+        <button type="button" onclick="multiplyBy()">Multiply</button>
+        <button type="button" onclick="sumBy()">Add</button>
+        <button type="button" class="secondary" onclick="square1By()">Square of 1st</button>
+        <button type="button" onclick="divideBy()">Divide</button>
+        <button type="button" class="secondary" onclick="square2By()">Square of 2nd</button>
+        <button type="button" onclick="subtractBy()">Subtract</button>
+      </div>
+    </form>
+
+    <section class="result-panel" aria-live="polite">
+      <p class="result-heading">The result is:</p>
+      <div id="result">—</div>
+      <p id="message"></p>
+    </section>
+
+    <p class="footer">Project #7 · Two-number calculator</p>
+  </main>
+</body>
+</html>
